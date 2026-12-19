@@ -1,0 +1,42 @@
+# ── 환경 변수 / 비밀 정보 ─────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+.credentials/
+credentials*.json
+token*.json
+
+# ── OS 파일 ──────────────────────────────────────────
+.DS_Store
+._*
+.AppleDouble
+Thumbs.db
+desktop.ini
+
+# ── 편집기 / IDE ─────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*~
+*.sublime-workspace
+
+# ── 언어 / 패키지 ─────────────────────────────────────
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# ── 로그 / 임시 파일 ───────────────────────────────────
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+tmp/
